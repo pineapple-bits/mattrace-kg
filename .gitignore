@@ -1,0 +1,32 @@
+# Python & Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Secrets & Environment
+.env
+.env.*
+
+# Heavy Local Corpus, Parsed Artifacts & Databases (kept out of Git)
+data/raw_pdfs/*.pdf
+data/raw_pdfs/manifest.json
+data/parsed/*
+data/kg/*.db
+data/kg/*.db-*
+data/exports/*
+!data/raw_pdfs/.gitkeep
+!data/parsed/.gitkeep
+
+# Temporary Helper Scripts & OS Noise
+setup_*.py
+apply_step*.py
+fix_ui.py
+publish_github.ps1
+.DS_Store
+Thumbs.db

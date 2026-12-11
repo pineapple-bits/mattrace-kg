@@ -1,0 +1,140 @@
+{
+  "sample_of_total": 4474,
+  "records": [
+    {
+      "record_id": "oa_W4404353050_rec_0053",
+      "canonical_formula": "Ag0.75Pt0.25",
+      "property_name": "a_pbe",
+      "value_si": 4.047,
+      "unit_si": "",
+      "source": {
+        "doc_id": "oa_W4404353050",
+        "doi": "10.1038/s41524-024-01455-8",
+        "arxiv_id": null,
+        "quality_score": 90.63,
+        "tier": "A_HIGH",
+        "page_no": 3,
+        "section_heading": "Computational determination of energy datasets",
+        "table_id": "oa_W4404353050_table_001",
+        "chunk_id": "oa_W4404353050_chunk_0015",
+        "bbox": {
+          "l": 38.3,
+          "t": 73.39,
+          "r": 562.73,
+          "b": 504.91,
+          "coord_origin": "TOPLEFT"
+        },
+        "verbatim_quote": "| Ag3Pt   | L12         |      | NM          |       4.047 |       3.958 | 3.894 f       | 4.060*                 |            0.00716 |             0.0238 |                      | 0.0130*                     |",
+        "grounding_score": 1.0
+      }
+    },
+    {
+      "record_id": "oa_W4404353050_rec_0054",
+      "canonical_formula": "Ag0.75Pt0.25",
+      "property_name": "a_qna",
+      "value_si": 3.958,
+      "unit_si": "",
+      "source": {
+        "doc_id": "oa_W4404353050",
+        "doi": "10.1038/s41524-024-01455-8",
+        "arxiv_id": null,
+        "quality_score": 90.63,
+        "tier": "A_HIGH",
+        "page_no": 3,
+        "section_heading": "Computational determination of energy datasets",
+        "table_id": "oa_W4404353050_table_001",
+        "chunk_id": "oa_W4404353050_chunk_0015",
+        "bbox": {
+          "l": 38.3,
+          "t": 73.39,
+          "r": 562.73,
+          "b": 504.91,
+          "coord_origin": "TOPLEFT"
+        },
+        "verbatim_quote": "| Ag3Pt   | L12         |      | NM          |       4.047 |       3.958 | 3.894 f       | 4.060*                 |            0.00716 |             0.0238 |                      | 0.0130*                     |",
+        "grounding_score": 1.0
+      }
+    },
+    {
+      "record_id": "oa_W4404353050_rec_0055",
+      "canonical_formula": "Ag0.75Pt0.25",
+      "property_name": "hf_ev_atom_pbe",
+      "value_si": 0.00716,
+      "unit_si": "",
+      "source": {
+        "doc_id": "oa_W4404353050",
+        "doi": "10.1038/s41524-024-01455-8",
+        "arxiv_id": null,
+        "quality_score": 90.63,
+        "tier": "A_HIGH",
+        "page_no": 3,
+        "section_heading": "Computational determination of energy datasets",
+        "table_id": "oa_W4404353050_table_001",
+        "chunk_id": "oa_W4404353050_chunk_0015",
+        "bbox": {
+          "l": 38.3,
+          "t": 73.39,
+          "r": 562.73,
+          "b": 504.91,
+          "coord_origin": "TOPLEFT"
+        },
+        "verbatim_quote": "| Ag3Pt   | L12         |      | NM          |       4.047 |       3.958 | 3.894 f       | 4.060*                 |            0.00716 |             0.0238 |                      | 0.0130*                     |",
+        "grounding_score": 1.0
+      }
+    },
+    {
+      "record_id": "oa_W4404353050_rec_0056",
+      "canonical_formula": "Ag0.75Pt0.25",
+      "property_name": "hf_ev_atom_qna",
+      "value_si": 0.0238,
+      "unit_si": "",
+      "source": {
+        "doc_id": "oa_W4404353050",
+        "doi": "10.1038/s41524-024-01455-8",
+        "arxiv_id": null,
+        "quality_score": 90.63,
+        "tier": "A_HIGH",
+        "page_no": 3,
+        "section_heading": "Computational determination of energy datasets",
+        "table_id": "oa_W4404353050_table_001",
+        "chunk_id": "oa_W4404353050_chunk_0015",
+        "bbox": {
+          "l": 38.3,
+          "t": 73.39,
+          "r": 562.73,
+          "b": 504.91,
+          "coord_origin": "TOPLEFT"
+        },
+        "verbatim_quote": "| Ag3Pt   | L12         |      | NM          |       4.047 |       3.958 | 3.894 f       | 4.060*                 |            0.00716 |             0.0238 |                      | 0.0130*                     |",
+        "grounding_score": 1.0
+      }
+    },
+    {
+      "record_id": "oa_W4404353050_rec_0007",
+      "canonical_formula": "Al1",
+      "property_name": "a_pbe",
+      "value_si": 4.048,
+      "unit_si": "",
+      "source": {
+        "doc_id": "oa_W4404353050",
+        "doi": "10.1038/s41524-024-01455-8",
+        "arxiv_id": null,
+        "quality_score": 90.63,
+        "tier": "A_HIGH",
+        "page_no": 3,
+        "section_heading": "Computational determination of energy datasets",
+        "table_id": "oa_W4404353050_table_001",
+        "chunk_id": "oa_W4404353050_chunk_0015",
+        "bbox": {
+          "l": 38.3,
+          "t": 73.39,
+          "r": 562.73,
+          "b": 504.91,
+          "coord_origin": "TOPLEFT"
+        },
+        "verbatim_quote": "| Al      | FCC         |      | NM          |       4.048 |       4.021 | 4.049 c       | 4.040*                 |                    |                    |                      |                             |",
+        "grounding_score": 1.0
+      }
+    }
+  ]
+}

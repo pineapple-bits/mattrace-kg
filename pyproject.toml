@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mattrace-kg"
+version = "0.1.0"
+description = "Provenance-first Scientific Knowledge Graph & RAG Engine for Materials Science"
+requires-python = ">=3.10"
+dependencies = [
+    "docling>=2.63.0",
+    "pydantic>=2.7.0",
+    "pandas>=2.2.0",
+    "tabulate>=0.9.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[project.scripts]
+mattrace = "mattrace.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
